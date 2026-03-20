@@ -72,3 +72,9 @@ Estos proyectos demuestran mi capacidad para:
 - Aplicar buenas prácticas y patrones avanzados de React
 - Todo listo para integrarlo en un portafolio profesional o para usarlo como referencia en entrevistas de trabajo.
 
+
+
+⚙️ Instalación
+
+
+
