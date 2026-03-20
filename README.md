@@ -77,7 +77,7 @@ Estos proyectos demuestran mi capacidad para:
 ⚙️ Instalación
 
 ```bash
-git clone https://github.com/Ismabc05/curso-react-router.git
+git clone git clone https://github.com/Ismabc05/curso-react-router.git
 cd curso-react-avanzado
 
 
